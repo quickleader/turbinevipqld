@@ -51,6 +51,34 @@
     {{ end }}"priceCurrency": {{ .Params.priceCurrency | default "USD" | jsonify | safeJS }},
     "availability": "https://schema.org/InStock",
     "itemCondition": "https://schema.org/NewCondition",
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "applicableCountry": ["ID", "PH", "MY", "TH", "SA", "AE", "IT", "BR", "CA", "ZA"],
+      "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+    },
+    {{/* 运费按 CIF/询价协商，不输出固定运费；目的地与时效为声明值，时效为国际海运行业典型区间 */}}
+    "shippingDetails": {
+      "@type": "OfferShippingDetails",
+      "shippingDestination": {
+        "@type": "DefinedRegion",
+        "addressCountry": ["ID", "PH", "MY", "TH", "SA", "AE", "IT", "BR", "CA", "ZA"]
+      },
+      "deliveryTime": {
+        "@type": "ShippingDeliveryTime",
+        "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 3,
+          "maxValue": 7,
+          "unitCode": "DAY"
+        },
+        "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 15,
+          "maxValue": 45,
+          "unitCode": "DAY"
+        }
+      }
+    },
     "seller": {
       "@type": "Organization",
       "name": "Qingdao Quickleader International Trade Co., Ltd."

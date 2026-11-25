@@ -131,7 +131,13 @@
         {{ with .Site.Params.social.whatsapp }}{{ $socials = $socials | append . }}{{ end }}
         {{ with .Site.Params.linkedin }}{{ $socials = $socials | append . }}{{ end }}
         {{ range $i, $s := $socials }}{{ if gt $i 0 }},{{ end }}"{{ $s }}"{{ end }}
-      ]
+      ],
+      {{/* 全局退货政策：B2B 大型电力设备，不支持退货（与产品页 offers 内声明一致） */}}
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": ["ID", "PH", "MY", "TH", "SA", "AE", "IT", "BR", "CA", "ZA"],
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+      }
     }
     {{ if not .IsHome }},
     {
