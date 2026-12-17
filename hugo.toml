@@ -157,10 +157,63 @@ googleSiteVerification = "google-site-verification=XXXXXXXXXXX"
     pageRef = "/products"
     weight = 3
   [[languages.zh.menu.main]]
+    identifier = "spare_parts"
+    name = "备品备件"
+    url = "/zh/products/turbine-spare-parts/"
+    weight = 4
+  [[languages.zh.menu.main]]
+    identifier = "spb_htc"
+    parent = "spare_parts"
+    name = "HTC（杭汽）备件"
+    url = "/zh/htc-steam-turbine-parts/"
+    weight = 1
+  [[languages.zh.menu.main]]
+    identifier = "spb_dec"
+    parent = "spare_parts"
+    name = "DEC（东汽）备件"
+    url = "/zh/dec-steam-turbine-parts/"
+    weight = 2
+  [[languages.zh.menu.main]]
+    identifier = "spb_stc"
+    parent = "spare_parts"
+    name = "STC（上汽）备件"
+    url = "/zh/stc-steam-turbine-parts/"
+    weight = 3
+  [[languages.zh.menu.main]]
+    identifier = "spb_ntc"
+    parent = "spare_parts"
+    name = "NTC（南汽）备件"
+    url = "/zh/ntc-steam-turbine-parts/"
+    weight = 4
+  [[languages.zh.menu.main]]
+    identifier = "spc_blades"
+    parent = "spare_parts"
+    name = "汽轮机叶片与喷嘴"
+    url = "/zh/steam-turbine-blades/"
+    weight = 5
+  [[languages.zh.menu.main]]
+    identifier = "spc_carrier"
+    parent = "spare_parts"
+    name = "汽轮机持环"
+    url = "/zh/steam-turbine-blade-carrier/"
+    weight = 6
+  [[languages.zh.menu.main]]
+    identifier = "spc_bearings"
+    parent = "spare_parts"
+    name = "轴承与汽封"
+    url = "/zh/turbine-bearings-seals/"
+    weight = 7
+  [[languages.zh.menu.main]]
+    identifier = "spc_valves"
+    parent = "spare_parts"
+    name = "阀门与执行机构"
+    url = "/zh/turbine-governing-valves/"
+    weight = 8
+  [[languages.zh.menu.main]]
     identifier = "contact"
     name = "联系我们"
     pageRef = "/contact"
-    weight = 4
+    weight = 5
   [[languages.zh.menu.main]]
     identifier = "transformers_eu"
     name = "变压器·欧美"
@@ -191,10 +244,63 @@ googleSiteVerification = "google-site-verification=XXXXXXXXXXX"
     pageRef = "/products"
     weight = 3
   [[languages.it.menu.main]]
+    identifier = "spare_parts"
+    name = "Ricambi"
+    url = "/it/products/turbine-spare-parts/"
+    weight = 4
+  [[languages.it.menu.main]]
+    identifier = "spb_htc"
+    parent = "spare_parts"
+    name = "Ricambi HTC (Hangzhou)"
+    url = "/it/htc-steam-turbine-parts/"
+    weight = 1
+  [[languages.it.menu.main]]
+    identifier = "spb_dec"
+    parent = "spare_parts"
+    name = "Ricambi DEC (Dongfang)"
+    url = "/it/dec-steam-turbine-parts/"
+    weight = 2
+  [[languages.it.menu.main]]
+    identifier = "spb_stc"
+    parent = "spare_parts"
+    name = "Ricambi STC (Shanghai)"
+    url = "/it/stc-steam-turbine-parts/"
+    weight = 3
+  [[languages.it.menu.main]]
+    identifier = "spb_ntc"
+    parent = "spare_parts"
+    name = "Ricambi NTC (Nanjing)"
+    url = "/it/ntc-steam-turbine-parts/"
+    weight = 4
+  [[languages.it.menu.main]]
+    identifier = "spc_blades"
+    parent = "spare_parts"
+    name = "Pale e ugelli"
+    url = "/it/steam-turbine-blades/"
+    weight = 5
+  [[languages.it.menu.main]]
+    identifier = "spc_carrier"
+    parent = "spare_parts"
+    name = "Portapali"
+    url = "/it/steam-turbine-blade-carrier/"
+    weight = 6
+  [[languages.it.menu.main]]
+    identifier = "spc_bearings"
+    parent = "spare_parts"
+    name = "Cuscinetti e tenute"
+    url = "/it/turbine-bearings-seals/"
+    weight = 7
+  [[languages.it.menu.main]]
+    identifier = "spc_valves"
+    parent = "spare_parts"
+    name = "Valvole e servomotori"
+    url = "/it/turbine-governing-valves/"
+    weight = 8
+  [[languages.it.menu.main]]
     identifier = "contact"
     name = "Contatti"
     pageRef = "/contact"
-    weight = 4
+    weight = 5
   [[languages.it.menu.main]]
     identifier = "transformers_eu"
     name = "Trasformatori · EU"
