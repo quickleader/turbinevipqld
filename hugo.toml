@@ -70,10 +70,63 @@ googleSiteVerification = "google-site-verification=XXXXXXXXXXX"
     pageRef = "/products"
     weight = 3
   [[languages.en.menu.main]]
+    identifier = "spare_parts"
+    name = "Spare Parts"
+    url = "/en/products/turbine-spare-parts/"
+    weight = 4
+  [[languages.en.menu.main]]
+    identifier = "spb_htc"
+    parent = "spare_parts"
+    name = "HTC (Hangzhou Turbine) Parts"
+    url = "/en/htc-steam-turbine-parts/"
+    weight = 1
+  [[languages.en.menu.main]]
+    identifier = "spb_dec"
+    parent = "spare_parts"
+    name = "DEC (Dongfang Turbine) Parts"
+    url = "/en/dec-steam-turbine-parts/"
+    weight = 2
+  [[languages.en.menu.main]]
+    identifier = "spb_stc"
+    parent = "spare_parts"
+    name = "STC (Shanghai Turbine) Parts"
+    url = "/en/stc-steam-turbine-parts/"
+    weight = 3
+  [[languages.en.menu.main]]
+    identifier = "spb_ntc"
+    parent = "spare_parts"
+    name = "NTC (Nanjing Turbine) Parts"
+    url = "/en/ntc-steam-turbine-parts/"
+    weight = 4
+  [[languages.en.menu.main]]
+    identifier = "spc_blades"
+    parent = "spare_parts"
+    name = "Turbine Blades & Nozzles"
+    url = "/en/steam-turbine-blades/"
+    weight = 5
+  [[languages.en.menu.main]]
+    identifier = "spc_carrier"
+    parent = "spare_parts"
+    name = "Turbine Blade Carriers"
+    url = "/en/steam-turbine-blade-carrier/"
+    weight = 6
+  [[languages.en.menu.main]]
+    identifier = "spc_bearings"
+    parent = "spare_parts"
+    name = "Bearings & Seals"
+    url = "/en/turbine-bearings-seals/"
+    weight = 7
+  [[languages.en.menu.main]]
+    identifier = "spc_valves"
+    parent = "spare_parts"
+    name = "Valves & Actuators"
+    url = "/en/turbine-governing-valves/"
+    weight = 8
+  [[languages.en.menu.main]]
     identifier = "contact"
     name = "Contact Us"
     pageRef = "/contact"
-    weight = 4
+    weight = 5
   [[languages.en.menu.main]]
     identifier = "transformers_eu"
     name = "Transformers · EU"

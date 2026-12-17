@@ -624,3 +624,23 @@ other = "铁心紧固力监测装置"
 [teu_wy13]
 other = "风冷控制柜"
 
+[menu_by_brand]
+other = "按 OEM 品牌"
+
+[menu_by_component]
+other = "按部件分类"
+
+[oem_bc_parts]
+other = "备品备件"
+
+[oem_related_title]
+other = "相关原厂备件页面"
+
+[oem_cta_title]
+other = "申请备件报价"
+
+[oem_cta_desc]
+other = "发送零件号、汽轮机铭牌照片或图纸，我们的工程师将回复正式报价。"
+
+[oem_cta_btn]
+other = "申请备件报价 / 上传图纸"

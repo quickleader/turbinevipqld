@@ -1,0 +1,5 @@
+# 301: 旧薄产品页 -> 新 OEM 聚合页（旧页 canonical 同时指向新页，双保险）
+/en/products/turbine-blades/ /en/steam-turbine-blades/ 301
+/en/products/turbine-blades /en/steam-turbine-blades/ 301
+/en/products/blade-carrier/ /en/steam-turbine-blade-carrier/ 301
+/en/products/blade-carrier /en/steam-turbine-blade-carrier/ 301

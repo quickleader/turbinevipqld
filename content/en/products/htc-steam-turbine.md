@@ -11,3 +11,5 @@ keywords = "HTC steam turbine, Hangzhou turbine, condensing turbine, back-pressu
 +++
 
 Hangzhou Turbine Group steam turbines, condensing and back-pressure types, 3MW to 200MW.
+
+Looking for replacement parts for your HTC unit? See our dedicated [HTC (Hangzhou Turbine) OEM spare parts](/en/htc-steam-turbine-parts/) page.

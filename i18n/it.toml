@@ -624,3 +624,23 @@ other = "Monitor Forza di Serraggio del Nucleo"
 [teu_wy13]
 other = "Armadio Controllo Raffreddamento ad Aria"
 
+[menu_by_brand]
+other = "Per marca OEM"
+
+[menu_by_component]
+other = "Per componente"
+
+[oem_bc_parts]
+other = "Ricambi"
+
+[oem_related_title]
+other = "Pagine correlate ricambi OEM"
+
+[oem_cta_title]
+other = "Richiedi un preventivo ricambi"
+
+[oem_cta_desc]
+other = "Inviaci il numero di parte, la foto della targhetta della turbina o il disegno: i nostri ingegneri risponderanno con un'offerta formale."
+
+[oem_cta_btn]
+other = "Richiedi preventivo / Carica disegno"

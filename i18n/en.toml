@@ -29,13 +29,13 @@ other = "Valves"
 other = "Power Plant 4S Service Center · Since 2003"
 
 [hero_title_1]
-other = "4S Service Center"
+other = "Genuine OEM Spare Parts for"
 
 [hero_title_2]
-other = "for Your"
+other = "Steam Turbines, Gas Turbines"
 
 [hero_title_3]
-other = "Power Plant"
+other = "& Boilers"
 
 [hero_subtitle]
 other = "Sale / Spare Parts / Service / Survey — One-step EPC solutions, steam turbines, boilers and maintenance for power plants worldwide. 20+ years of engineering excellence from Qingdao, the starting point of the Belt and Road."
@@ -633,3 +633,23 @@ other = "Core Clamping Force Monitor"
 [teu_wy13]
 other = "Air-Cooling Control Cabinet"
 
+[menu_by_brand]
+other = "By OEM Brand"
+
+[menu_by_component]
+other = "By Component"
+
+[oem_bc_parts]
+other = "Spare Parts"
+
+[oem_related_title]
+other = "Related OEM Spare Parts Pages"
+
+[oem_cta_title]
+other = "Request a Part Quote"
+
+[oem_cta_desc]
+other = "Send your part number, turbine nameplate photo or drawing — our engineers reply with a formal quotation."
+
+[oem_cta_btn]
+other = "Request Part Quote / Upload Drawing"

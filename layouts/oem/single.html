@@ -1,0 +1,43 @@
+{{ define "main" }}
+<section class="page-header">
+  <div class="container">
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.subtitle }}<p>{{ . }}</p>{{ end }}
+    <div class="breadcrumb">
+      <a href="{{ .Site.Home.RelPermalink }}">{{ T "home" }}</a> /
+      <a href="{{ "/products/turbine-spare-parts/" | relLangURL }}">{{ T "oem_bc_parts" }}</a> /
+      {{ .Title }}
+    </div>
+  </div>
+</section>
+
+<article class="article container oem-article">
+  {{ .Content }}
+
+  {{ with .Params.related }}
+  <div class="oem-related">
+    <h2>{{ T "oem_related_title" }}</h2>
+    <div class="related-grid">
+      {{ range . }}
+      <a class="related-card" href="{{ .url }}">
+        <span class="related-name">{{ .name }}</span>
+        <span class="related-desc">{{ .desc }}</span>
+      </a>
+      {{ end }}
+    </div>
+  </div>
+  {{ end }}
+
+  <div class="oem-cta-inline">
+    <a href="{{ "/contact/" | relLangURL }}" class="btn btn-primary">{{ T "oem_cta_btn" }}</a>
+  </div>
+</article>
+
+<section class="cta-band">
+  <div class="container">
+    <h2>{{ T "oem_cta_title" }}</h2>
+    <p>{{ T "oem_cta_desc" }}</p>
+    <a href="{{ "/contact/" | relLangURL }}" class="btn btn-primary">{{ T "oem_cta_btn" }} →</a>
+  </div>
+</section>
+{{ end }}

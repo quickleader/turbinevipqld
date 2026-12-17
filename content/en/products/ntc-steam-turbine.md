@@ -8,3 +8,5 @@ keywords = "NTC steam turbine, Nanjing turbine, industrial steam turbine, cogene
 +++
 
 Nanjing Turbine Group (NTC) industrial steam turbines for power generation and industrial applications.
+
+Looking for replacement parts for your NTC unit? See our dedicated [NTC (Nanjing Turbine) OEM spare parts](/en/ntc-steam-turbine-parts/) page.

@@ -21,15 +21,19 @@
 <meta name="baidubot" content="index, follow">
 
 {{/* ========================================
-     CANONICAL URL
+     CANONICAL URL（支持 front matter canonical 覆盖，用于旧薄页指向新聚合页）
      ======================================== */}}
-<link rel="canonical" href="{{ .Permalink }}">
+{{ $canonical := .Permalink }}
+{{ with .Params.canonical }}{{ $canonical = . }}{{ end }}
+<link rel="canonical" href="{{ $canonical }}">
+{{ $seoTitle := .Title }}
+{{ with .Params.title_tag }}{{ $seoTitle = . }}{{ end }}
 
 {{/* ========================================
      OPEN GRAPH — Facebook / LinkedIn / WeChat
      ======================================== */}}
 {{ $logo := .Site.Params.logo | default "img/logo/mark.webp" }}
-<meta property="og:title" content="{{ .Title }}">
+<meta property="og:title" content="{{ $seoTitle }}">
 <meta property="og:description" content="{{ with .Description }}{{ . | truncate 200 }}{{ else }}{{ with .Params.summary }}{{ . | truncate 200 }}{{ else }}{{ .Site.Params.description | truncate 200 }}{{ end }}{{ end }}">
 <meta property="og:image" content="{{ if strings.HasPrefix $logo "http" }}{{ $logo }}{{ else }}{{ absURL $logo }}{{ end }}">
 <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
@@ -46,7 +50,7 @@
      TWITTER CARD
      ======================================== */}}
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{{ .Title }}">
+<meta name="twitter:title" content="{{ $seoTitle }}">
 <meta name="twitter:description" content="{{ with .Description }}{{ . | truncate 200 }}{{ else }}{{ with .Params.summary }}{{ . | truncate 200 }}{{ else }}{{ .Site.Params.description | truncate 200 }}{{ end }}{{ end }}">
 <meta name="twitter:image" content="{{ if strings.HasPrefix $logo "http" }}{{ $logo }}{{ else }}{{ absURL $logo }}{{ end }}">
 
@@ -55,11 +59,13 @@
      .AllTranslations 已含当前页，无需再单独输出自身，避免重复
      lang→hreflang 映射：zh 统一输出 zh-CN，与 sitemap 保持一致
      ======================================== */}}
+{{ if not .Params.canonical }}
 {{ $hreflangMap := dict "en" "en" "zh" "zh-CN" "it" "it" }}
 {{ range .AllTranslations }}
 <link rel="alternate" hreflang="{{ index $hreflangMap .Lang | default .Lang }}" href="{{ .Permalink }}">
 {{ end }}
 <link rel="alternate" hreflang="x-default" href="{{ .Site.Home.Permalink }}">
+{{ end }}
 
 {{/* ========================================
      GEO TARGETING — Country Codes & Coordinates
