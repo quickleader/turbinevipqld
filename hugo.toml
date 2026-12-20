@@ -12,8 +12,8 @@ theme = []
 disableKinds = []
 summaryLength = 80
 
-# Google Analytics
-googleAnalytics = "G-XXXXXXXXXX"
+# Google Analytics（GA4 衡量 ID，数据流 www.turbinevip.com，2026-12-20 老板提供）
+googleAnalytics = "G-L80RRS5MYW"
 googleSiteVerification = "google-site-verification=XXXXXXXXXXX"
 
 # Geo-targeting params
@@ -37,6 +37,8 @@ googleSiteVerification = "google-site-verification=XXXXXXXXXXX"
   lng = 120.3826
   description = "Established in 2003, Qingdao Quickleader provides EPC solutions, steam turbines, boilers, power plant equipment, spare parts and maintenance services. Power Plant 4S Service Center: Sale, Spare Parts, Service, Survey."
   logo = "img/logo/mark.webp"
+  # Google Analytics（ga.html partial 读取此键；与顶层 googleAnalytics 保持同值）
+  googleAnalytics = "G-L80RRS5MYW"
   # Geo-targeting
   country = "CN"
   # Social profiles
