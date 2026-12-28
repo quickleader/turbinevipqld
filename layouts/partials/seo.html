@@ -136,6 +136,7 @@
         {{ $socials := slice }}
         {{ with .Site.Params.social.whatsapp }}{{ $socials = $socials | append . }}{{ end }}
         {{ with .Site.Params.linkedin }}{{ $socials = $socials | append . }}{{ end }}
+        {{ with .Site.Params.sisterSite }}{{ $socials = $socials | append . }}{{ end }}{{/* 同法人实体官网，助力实体消歧；LinkedIn 官方主页暂未建立，URL 待老板提供后经 [params] linkedin 补入 */}}
         {{ range $i, $s := $socials }}{{ if gt $i 0 }},{{ end }}"{{ $s }}"{{ end }}
       ],
       {{/* 全局退货政策：B2B 大型电力设备，不支持退货（与产品页 offers 内声明一致） */}}

@@ -46,6 +46,8 @@ googleSiteVerification = "7-nWpS2RtJJRKi4x3ZkR5_PJl3m0oXRoEcBvET9TDH8"
   country = "CN"
   # Social profiles
   linkedin = ""
+  # 同法人实体官网（Organization JSON-LD sameAs 引用，2026-12-28）
+  sisterSite = "https://yunbm.com/"
 
 [params.social]
   whatsapp = "https://wa.me/8618669821130"
