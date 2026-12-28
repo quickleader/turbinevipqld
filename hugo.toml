@@ -14,7 +14,8 @@ summaryLength = 80
 
 # Google Analytics（GA4 衡量 ID，数据流 www.turbinevip.com，2026-12-20 老板提供）
 googleAnalytics = "G-L80RRS5MYW"
-googleSiteVerification = "google-site-verification=XXXXXXXXXXX"
+# Google Search Console 验证 token（2026-12-28 取自域名 DNS TXT 记录实测，GSC 已通过 DNS 方式验证）
+googleSiteVerification = "7-nWpS2RtJJRKi4x3ZkR5_PJl3m0oXRoEcBvET9TDH8"
 
 # Geo-targeting params
 [params]
@@ -39,6 +40,8 @@ googleSiteVerification = "google-site-verification=XXXXXXXXXXX"
   logo = "img/logo/mark.webp"
   # Google Analytics（ga.html partial 读取此键；与顶层 googleAnalytics 保持同值）
   googleAnalytics = "G-L80RRS5MYW"
+  # Google Search Console（ga.html partial 读取此键；与顶层同名键保持同值，2026-12-28 DNS TXT 实测 token）
+  googleSiteVerification = "7-nWpS2RtJJRKi4x3ZkR5_PJl3m0oXRoEcBvET9TDH8"
   # Geo-targeting
   country = "CN"
   # Social profiles
